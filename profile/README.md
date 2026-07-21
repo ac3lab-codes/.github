@@ -1,36 +1,36 @@
 # ACE Laboratory — codes
 
-**The Analytics for Competitive Excellence (ACE) Laboratory** is a collaborative initiative between [PESC/COPPE/UFRJ](https://www.cos.ufrj.br/) and [Cefet/RJ](https://www.cefet-rj.br/), dedicated to advancing sports analytics through research, education, and applied projects.
+O **The Analytics for Competitive Excellence (ACE) Laboratory** é uma iniciativa colaborativa entre [PESC/COPPE/UFRJ](https://www.cos.ufrj.br/) e [Cefet/RJ](https://www.cefet-rj.br/), dedicada ao avanço de sports analytics por meio de pesquisa, educação e projetos aplicados.
 
-This organization hosts the lab’s **code repositories**: shared platforms, project templates, PeD (research & development) work, and technical posts pipelines.
+Esta organização hospeda os **repositórios de código** do laboratório: plataformas compartilhadas, templates de projeto, trabalhos de PeD (pesquisa e desenvolvimento) e pipelines de posts técnicos.
 
-> Marrying academic rigor with practical applications to benefit sports.
+> Unindo rigor acadêmico a aplicações práticas em benefício do esporte.
 
-## What we do
+## O que fazemos
 
-- **Research & development** — applied sports analytics, metrics, and experiments  
-- **Technical posts** — data-driven write-ups for the lab blog and LinkedIn  
-- **Reusable code** — libraries, templates, and tooling for football (and beyond) analytics  
-- **Academic production** — theses, papers, and scientific events  
+- **Pesquisa e desenvolvimento** — sports analytics aplicado, métricas e experimentos  
+- **Posts técnicos** — conteúdos orientados a dados para o blog do lab e LinkedIn  
+- **Código reutilizável** — bibliotecas, templates e ferramentas para analytics de futebol (e além)  
+- **Produção acadêmica** — TCCs, artigos e eventos científicos  
 
 ## Explore
 
 | | |
 |---|---|
-| Website & blog | [ac3lab.github.io](https://ac3lab.github.io/) |
+| Site e blog | [ac3lab.github.io](https://ac3lab.github.io/) |
 | LinkedIn | [ACE Laboratory](https://www.linkedin.com/company/ac3lab/) |
 | Email | [ace@cos.ufrj.br](mailto:ace@cos.ufrj.br) |
 
-## Repositories (overview)
+## Repositórios (visão geral)
 
-| Focus | Role |
+| Foco | Papel |
 |---|---|
-| `sports-utils` | Shared sports data platform + Python library |
-| `template-pd` / `template-post` | GitHub Templates for PeD and Post projects |
-| `*-pd-*` / `*-post-*` | Individual research and publication projects |
-| `ace-lab-docs` | Internal documentation and lab processes |
+| `sports-utils` | Plataforma compartilhada de dados esportivos + biblioteca Python |
+| `template-pd` / `template-post` | Templates GitHub para projetos PeD e Post |
+| `*-pd-*` / `*-post-*` | Projetos individuais de pesquisa e publicação |
+| `ace-lab-docs` | Documentação interna e processos do laboratório |
 
-For a local workspace that clones sibling repos side by side, see [`ac3lab-codes`](https://github.com/ac3lab-codes/ac3lab-codes).
+Para um workspace local que clona os repositórios irmãos lado a lado, veja [`ac3lab-codes`](https://github.com/ac3lab-codes/ac3lab-codes).
 
 ---
 
